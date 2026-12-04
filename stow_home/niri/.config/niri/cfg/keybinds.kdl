@@ -8,7 +8,7 @@ binds {
     Mod+D { spawn "discord"; }
     Mod+S { spawn "steam"; }
     Mod+M { spawn "spotify"; }
-    Mod+T { spawn "telegram-desktop"; }
+    Mod+T { spawn "Telegram"; }
 
     // --- Noctalia ---
     Mod+Shift+S                         hotkey-overlay-title="Open Settings: noctalia settings" { spawn-sh "noctalia msg settings-toggle"; }
